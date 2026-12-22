@@ -10,7 +10,7 @@
     "cs.LG"
   ],
   "comments": "7 pages main text, 13 pages methods supplement. Pre-registered adaptation study of arXiv:2605.17036v4 at four sizes, with the tuned order-up-to rule as the reference and a deviations section listing where the protocol was not followed. Artifacts committed at tag arxiv-submission-1; repository private, available on request.",
-  "license_recommendation": "MIT for the code and result data (see LICENSE). The paper text itself is offered under CC BY 4.0 at submission; if the arXiv license chosen is different, change both the submission form and docs/arxiv/CHECKLIST.md, because the LICENSE file grants MIT for software and documentation and does not grant CC BY separately.",
+  "license_recommendation": "MIT + NO CLAUDE License (MITNC-1.0), SPDX identifier LicenseRef-MITNC-1.0, for the code and result data (see LICENSE): MIT terms for everyone except Anthropic, PBC, source-available and not OSI-approved (https://github.com/the-shop/mitnc). The paper text itself is offered under CC BY 4.0 at submission; if the arXiv license chosen is different, change both the submission form and docs/arxiv/CHECKLIST.md, because the LICENSE file covers software, research and documentation under MITNC-1.0 and does not grant CC BY separately.",
   "reproducibility_pointer": {
     "url": "https://github.com/pepijnfrenken/agent-bullwhip-replication/tree/arxiv-submission-1",
     "state": "repository is PUBLIC as of 2026-11-25; unauthenticated fetch returns 200 for the repo, the tag tree and the raw PDF.",

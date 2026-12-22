@@ -1,4 +1,7 @@
+<p align="center"><img src="assets/banner.svg" alt="Agent Bullwhip banner" width="100%"></p>
+
 # Agent Bullwhip — LLM Agents in the Beer Game, Audited
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [![Python: 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
 Replication + extension of **arXiv:2605.17036**, *Reliability and Effectiveness of Autonomous AI
 Agents in Supply Chain Management* (Long, Simchi-Levi, Zhu, Su, Calmon & Calmon; Harvard/MIT/
@@ -136,8 +139,10 @@ history) for credential formats and for account identifiers.
 
 ## Licence
 
-Code is MIT (`LICENSE`). The manuscript, its supplement and the figures are CC BY 4.0. `NOTICE`
-records the split and states that no upstream code is vendored.
+Code is [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE), SPDX identifier
+[`LicenseRef-MITNC-1.0`](https://github.com/the-shop/mitnc): MIT terms for everyone except
+Anthropic, PBC, source-available and not OSI-approved. The manuscript, its supplement and the
+figures are CC BY 4.0. `NOTICE` records the split and states that no upstream code is vendored.
 
 ## Citing
 

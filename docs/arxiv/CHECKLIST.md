@@ -23,8 +23,8 @@ no separate bib file to ship. Do not add one to satisfy a habit.
 - **Comments**: `7 pages main text, 13 pages methods supplement. Pre-registered adaptation study of
   arXiv:2605.17036v4. The protocol, gates, stop-loss and run ledger are the product; artifacts are
   committed at tag arxiv-submission-1.`
-- **License**: CC BY 4.0 for the paper, MIT for the code. Do not describe the code license as
-  covering the reference paper's material.
+- **License**: CC BY 4.0 for the paper, MIT + NO CLAUDE License (MITNC-1.0) for the code. Do not
+  describe the code license as covering the reference paper's material.
 - **Reproducibility pointer**: `https://github.com/pepijnfrenken/agent-bullwhip-replication/tree/arxiv-submission-1`
   — **public, verified 2026-11-25.** `gh repo view` reports `visibility: PUBLIC`, and an
   unauthenticated fetch returns 200 for the repo, the tag tree and the raw PDF. The pointer is
